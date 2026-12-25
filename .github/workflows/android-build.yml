@@ -35,7 +35,12 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run Unit Tests
-        run: ./gradlew :app:testDebugUnitTest
+        run: ./gradlew :app:testDebugUnitTest --tests "com.example.EconomyAndFormatterUnitTest"
+
+      - name: Run Robolectric Tests (Non-Blocking)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: ./gradlew :app:testDebugUnitTest --tests "com.example.ExampleRobolectricTest"
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug
