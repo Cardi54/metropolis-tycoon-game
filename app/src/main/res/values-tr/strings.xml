@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Metropolis Tycoon</string>
+    <string name="app_subtitle">CITY EMPIRE</string>
+    <string name="tagline">Şehir kur. İmparatorluk yarat. Lider ol.</string>
+    <string name="play_cta">OYNA</string>
+    <string name="nav_city">Şehir</string>
+    <string name="nav_businesses">İşletmeler</string>
+    <string name="nav_managers">Yöneticiler</string>
+    <string name="nav_missions">Görevler</string>
+    <string name="nav_shop">Mağaza</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="welcome_back_title">Tekrar Hoş Geldin!</string>
+    <string name="claim_reward">Topla</string>
+    <string name="claimed">Alındı</string>
+    <string name="close">Kapat</string>
+    <string name="cancel">İptal</string>
+    <string name="confirm">Onayla</string>
+</resources>

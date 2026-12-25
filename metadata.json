@@ -1,0 +1,6 @@
+{
+  "name": "Metropolis Tycoon",
+  "description": "Build a vibrant isometric city empire from a coffee shop to global headquarters with 20 evolving businesses, 7 districts, managers, missions, offline earnings, and prestige.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

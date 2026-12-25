@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Metropolis Tycoon</string>
+    <string name="app_subtitle">CITY EMPIRE</string>
+    <string name="tagline">Build a city. Create an empire. Become the tycoon.</string>
+    <string name="play_cta">PLAY</string>
+    <string name="nav_city">City</string>
+    <string name="nav_businesses">Businesses</string>
+    <string name="nav_managers">Managers</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_shop">Shop</string>
+    <string name="settings_title">Settings</string>
+    <string name="welcome_back_title">Welcome Back!</string>
+    <string name="claim_reward">Claim</string>
+    <string name="claimed">Claimed</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+</resources>
